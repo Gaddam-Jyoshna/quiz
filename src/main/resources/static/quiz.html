@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplayer Quiz</title>
+    <link rel="stylesheet" href="/css/quiz.css">
+</head>
+
+<body>
+<div class="glass">
+<h1>Multiplayer Quiz System</h1>
+<h3 id="timer">Time: 10</h3>
+<h2 id="question">Loading...</h2>
+
+<div id="options"></div>
+<div id="question"></div>
+<div id="options"></div>
+
+<button onclick="nextQuestion()">Next</button>
+<button onclick="finishQuiz()">Final Submit</button>
+
+
+
+<!-- WebSocket -->
+<script src="/js/sockjs.min.js"></script>
+<script src="/js/stomp.min.js"></script>
+
+<script src="/js/quiz.js"></script>
+</div>
+</body>
+</html>

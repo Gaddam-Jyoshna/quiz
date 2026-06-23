@@ -1,0 +1,109 @@
+/* =========================
+   GLOBAL BACKGROUND
+========================= */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #221464, #bec629);
+    color: white;
+}
+
+/* =========================
+   GLASS CARD
+========================= */
+.glass {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 25px;
+    width: 60%;
+    max-width: 600px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   QUESTION TEXT
+========================= */
+h1, h2 {
+    text-align: center;
+}
+
+/* =========================
+   OPTIONS
+========================= */
+.option {
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.15);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.02);
+}
+
+.option.selected {
+    background: #00c6ff;
+    color: black;
+    font-weight: bold;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+
+    background: #00c6ff;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0072ff;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* =========================
+   TIMER
+========================= */
+#timer {
+    text-align: center;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* =========================
+   LEADERBOARD
+========================= */
+#leaderboard {
+    margin-top: 20px;
+}
+
+#leaderboard p {
+    padding: 8px;
+    background: rgba(255,255,255,0.1);
+    margin: 5px;
+    border-radius: 8px;
+}
